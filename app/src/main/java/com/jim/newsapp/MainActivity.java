@@ -36,7 +36,7 @@ public class MainActivity extends BaseActivity {
             init();
             _presenter = new MainPresenter(this);
 
-//            setRecyclerView("general");
+            setRecyclerView("general");
             initBottomNavigation();
         } catch (Exception e) {
             String ex = getCompleteExceptionMessage(e);
